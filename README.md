@@ -5,6 +5,10 @@ Challenge the computer, test your luck, and enjoy a clean responsive UI! 🎮
 
 ---
 
+<img width="1854" height="888" alt="Screenshot 2026-03-29 002951" src="https://github.com/user-attachments/assets/5499fdf9-2e6a-44de-b782-75de5fe0901a" />
+
+
+---
 ## 📌 Overview
 
 This project is a simple browser-based game where the user plays **Rock, Paper, Scissors** against the computer.  
@@ -22,10 +26,8 @@ It is a great beginner-friendly project to practice:
 ## 🚀 Live Demo
 
 🔗 **Live Website:**  
-`Add your G`
+`https://yuvi558.github.io/rock-paper-scissors-game/`
 
 Example:
 ```bash
 https://yuvi558.github.io/rock-paper-scissors-game/
-
-<img width="1854" height="888" alt="Screenshot 2026-03-29 002951" src="https://github.com/user-attachments/assets/817de75e-719a-46e1-828a-dc10408b8e98" />
